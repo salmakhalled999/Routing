@@ -1,0 +1,48 @@
+.bgOrange{
+    background-color: #FB5700;
+}
+
+.bgmainColor{
+background-color: #EC5C0E;
+}
+
+#footer{
+    padding: 80px 90px;
+    border-top: 1px solid #333333;
+    background-color: #161616;
+
+}
+
+.special::after{
+    position:absolute;
+    bottom: 138px;
+    right: 5px;
+    width: 35px;
+    height: 3px;
+    content: '';
+    background-color: #FB5700;
+}
+
+.special2::after{
+    position:absolute;
+    bottom: 178px;
+    right: 5px;
+    width: 35px;
+    height: 3px;
+    content: '';
+    background-color: #FB5700;
+}
+.special3::after{
+    position:absolute;
+    bottom: 189px;
+    right: 5px;
+    width: 35px;
+    height: 3px;
+    content: '';
+    background-color: #FB5700;
+}
+.inSub{
+    border: none;
+    border: 1px solid #333333;
+
+}

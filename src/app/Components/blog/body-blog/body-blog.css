@@ -1,0 +1,131 @@
+.bgmainColor{
+background-color: #EC5C0E;
+}
+.bg-orange500{
+    background-color:#ff69001a;
+}
+.bgCard{
+    background-color: #161616;
+}
+.bgDark{
+    background-color: #0A0A0A;
+}
+.mainColor{
+    color: #EC5C0E;
+}
+.gray{
+    color: #838282;
+}
+
+
+
+/*======================= start header =========================*/
+#header{
+    position: relative;
+    min-height: 50vh;
+    background:
+        linear-gradient(#26262680 1px, #0000 1px),
+        linear-gradient(90deg, #26262680 1px, #0000 1px);
+    background-size: 40px 40px;
+}
+
+.h-title{
+    font-size: 80px;
+    font-weight: 700;
+    color:white;
+}
+
+.h-span{
+    font-size: 80px;
+    font-weight: 700;
+    color: #EC5C0E;
+}
+
+.h-text{
+    color: #a1a1a1;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.shape1{
+    position:absolute;
+    top: 80px;
+    left:40px;
+    width: 288px;
+    height: 288px;
+    background-color: #ff69001a;
+    filter: blur(60px);
+
+}
+
+.shape2{
+    position:absolute;
+    top: 10%;
+    left:30%;
+    width: 500px;
+    height: 500px;
+    background-color: #ff69000d;
+    filter: blur(60px);
+
+}
+
+.shape3{
+    position:absolute;
+    bottom: 30px;
+    right: 40px;
+    width: 384px;
+    height: 384px;
+    background-color: #f0b1000d;
+    filter: blur(64px);
+}
+
+.card{
+    background-color: #161616cc;
+    border-radius: 25px;
+    border: 1px solid #262626;
+    height: 120px;
+}
+
+.c-text{
+    -webkit-text-fill-color: transparent;
+    background: linear-gradient(135deg, rgb(249, 115, 22), rgb(251, 191, 36)) text;
+}
+
+.c-p{
+    color: #737373;
+}
+
+.special{
+  border: 1px solid #333333;
+  cursor: pointer;
+}
+/*======================= end header =========================*/
+
+.main{
+    border: none;
+    border: 1px solid #333333;
+}
+
+/*======================= start articles =========================*/
+#articles{
+    padding: 25px 10px;
+}
+#event{
+    padding: 100px 55px;
+}
+
+.inner{
+    border: 1px solid #333333;
+
+}
+
+.evSp{
+    font-size: small;
+}
+
+.evIMg{
+    width: 20%;
+    height: 20%;
+}
+/*======================= end articles =========================*/
+

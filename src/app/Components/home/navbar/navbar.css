@@ -1,0 +1,26 @@
+.bgmainColor{
+background-color: #EC5C0E;
+}
+.bg-orange500{
+    background-color:#ff69001a;
+}
+
+/*======================= navbar start =========================*/
+.navbar{
+    height: 80px;
+    background-color: #161616;
+}
+.navbr-p{
+    font-size: 12px;
+    font-weight: 400;
+    color: #ff8904cc;
+}
+.imageWidth{
+    width: 50px;
+}
+.nav-link{
+    font-size: 14px;
+    font-weight: 400;
+    color: #a1a1a1;
+}
+/*======================= navbar end =========================*/
